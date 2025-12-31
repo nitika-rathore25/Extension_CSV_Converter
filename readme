@@ -1,0 +1,6 @@
+## API Key
+
+The API key is not provided in the repository.
+
+During local development, you may paste your API key temporarily in `popup.js` for testing purposes.
+Make sure to remove the API key before committing or pushing the code to GitHub.
